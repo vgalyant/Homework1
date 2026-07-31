@@ -1,6 +1,7 @@
 package org.example;
 
 import java.math.BigDecimal;
+import java.util.ArrayList;
 import java.util.List;
 
 public class BankAccount {
@@ -8,7 +9,7 @@ public class BankAccount {
     private String accountNumber;
     private BigDecimal balance;
     private User owner;
-    private List<Transaction> transactions;
+    private List<Transaction> transactions = new ArrayList<>();
 
     public BankAccount(String user, String accountNumber) {
 
@@ -29,7 +30,7 @@ public class BankAccount {
     }
 
     public void addTransaction(Transaction transaction) {
-
+    Transaction transaction1 = new
     }
 
 }

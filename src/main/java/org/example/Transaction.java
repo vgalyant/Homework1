@@ -10,14 +10,16 @@ public class Transaction {
     private LocalDateTime date;
     private BankAccount sourceAccount;
     private BankAccount targetAccount;
+    private String status;
 
-    public Transaction(String id, BigDecimal amount, String type, LocalDateTime date, BankAccount sourceAccount, BankAccount targetAccount) {
+    public Transaction(String id, BigDecimal amount, String type, LocalDateTime date, BankAccount sourceAccount, BankAccount targetAccount, String status) {
         this.id = id;
         this.amount = amount;
         this.type = type;
         this.date = date;
         this.sourceAccount = sourceAccount;
         this.targetAccount = targetAccount;
+        this.status = status;
     }
 
 }

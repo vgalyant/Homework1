@@ -6,6 +6,7 @@ public class BankService {
 
     public void createAccount(User user, String accountNumber) {
         BankAccount bankAccount = new BankAccount(user.toString(), accountNumber);
+        user.addBankAccount(bankAccount);
     }
 
     public void transfer(BankAccount source, BankAccount target, BigDecimal amount) {

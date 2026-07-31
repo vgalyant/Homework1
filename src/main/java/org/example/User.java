@@ -12,7 +12,9 @@ public class User {
         this.name = name;
         this.id = id;
     }
-
+    public void addBankAccount(BankAccount bankAccount) {
+        listAccounts.add(bankAccount);
+    }
     public List<BankAccount> getAccounts() {
         return listAccounts;
     }
